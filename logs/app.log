@@ -1,0 +1,1600 @@
+2025-11-29 17:17:51,030 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-11-29 17:17:51,599 INFO: \u2705 èâä˙AdminÉÜÅ[ÉUÅ[ÇçÏê¨ÇµÇ‹ÇµÇΩ
+2025-11-29 17:17:51,920 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-29 17:17:51,920 INFO: [33mPress CTRL+C to quit[0m
+2025-11-29 17:17:51,929 INFO:  * Restarting with stat
+2025-11-29 17:17:54,609 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-11-29 17:17:54,622 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-11-29 17:17:54,674 WARNING:  * Debugger is active!
+2025-11-29 17:17:54,681 INFO:  * Debugger PIN: 727-705-301
+2025-11-29 17:18:50,100 INFO: 127.0.0.1 - - [29/Nov/2025 17:18:50] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-29 17:19:46,827 INFO: 127.0.0.1 - - [29/Nov/2025 17:19:46] "GET /login HTTP/1.1" 200 -
+2025-11-29 17:21:20,398 INFO: adminÇ™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-11-29 17:21:20,401 INFO: 127.0.0.1 - - [29/Nov/2025 17:21:20] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-29 17:21:20,419 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-11-29 17:21:20,512 INFO: 127.0.0.1 - - [29/Nov/2025 17:21:20] "GET /users HTTP/1.1" 200 -
+2025-11-29 17:21:20,544 INFO: 127.0.0.1 - - [29/Nov/2025 17:21:20] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-11-29 17:21:41,761 INFO: 127.0.0.1 - - [29/Nov/2025 17:21:41] "GET /register HTTP/1.1" 200 -
+2025-11-29 17:22:03,504 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-11-29 17:22:03,506 INFO: 127.0.0.1 - - [29/Nov/2025 17:22:03] "GET /users HTTP/1.1" 200 -
+2025-11-29 17:22:03,524 INFO: 127.0.0.1 - - [29/Nov/2025 17:22:03] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-11-29 17:22:06,566 INFO: 127.0.0.1 - - [29/Nov/2025 17:22:06] "GET /register HTTP/1.1" 200 -
+2025-11-29 17:22:12,613 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-11-29 17:22:12,614 INFO: 127.0.0.1 - - [29/Nov/2025 17:22:12] "GET /users HTTP/1.1" 200 -
+2025-11-29 17:22:12,632 INFO: 127.0.0.1 - - [29/Nov/2025 17:22:12] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-11-29 17:22:19,584 INFO: 127.0.0.1 - - [29/Nov/2025 17:22:19] "GET /register HTTP/1.1" 200 -
+2025-11-29 17:29:24,072 INFO: ÉçÉOÉAÉEÉgÇµÇ‹ÇµÇΩ
+2025-11-29 17:29:24,072 INFO: 127.0.0.1 - - [29/Nov/2025 17:29:24] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-29 17:29:24,083 INFO: 127.0.0.1 - - [29/Nov/2025 17:29:24] "GET /login HTTP/1.1" 200 -
+2025-11-29 17:29:57,587 INFO: 127.0.0.1 - - [29/Nov/2025 17:29:57] "[32mGET /users HTTP/1.1[0m" 302 -
+2025-11-29 17:29:57,602 INFO: 127.0.0.1 - - [29/Nov/2025 17:29:57] "GET /login HTTP/1.1" 200 -
+2025-11-29 17:30:24,445 INFO: adminÇ™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-11-29 17:30:24,446 INFO: 127.0.0.1 - - [29/Nov/2025 17:30:24] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-29 17:30:24,457 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-11-29 17:30:24,458 INFO: 127.0.0.1 - - [29/Nov/2025 17:30:24] "GET /users HTTP/1.1" 200 -
+2025-11-29 17:30:24,478 INFO: 127.0.0.1 - - [29/Nov/2025 17:30:24] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-11-29 17:30:31,402 INFO: ÉçÉOÉAÉEÉgÇµÇ‹ÇµÇΩ
+2025-11-29 17:30:31,403 INFO: 127.0.0.1 - - [29/Nov/2025 17:30:31] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-29 17:30:31,417 INFO: 127.0.0.1 - - [29/Nov/2025 17:30:31] "GET /login HTTP/1.1" 200 -
+2025-11-29 17:30:39,731 INFO: 127.0.0.1 - - [29/Nov/2025 17:30:39] "[32mGET /register HTTP/1.1[0m" 302 -
+2025-11-29 17:30:39,757 INFO: 127.0.0.1 - - [29/Nov/2025 17:30:39] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:14:43,913 INFO:  * Detected change in 'C:\\workspace\\myapp\\app.py', reloading
+2025-12-02 16:14:44,553 INFO:  * Restarting with stat
+2025-12-02 16:14:51,066 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-02 16:14:51,078 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-02 16:14:51,216 WARNING:  * Debugger is active!
+2025-12-02 16:14:51,221 INFO:  * Debugger PIN: 727-705-301
+2025-12-02 16:17:18,254 INFO:  * Detected change in 'C:\\workspace\\myapp\\app.py', reloading
+2025-12-02 16:17:18,380 INFO:  * Restarting with stat
+2025-12-02 16:17:20,697 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-02 16:17:20,705 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-02 16:17:20,770 WARNING:  * Debugger is active!
+2025-12-02 16:17:20,773 INFO:  * Debugger PIN: 727-705-301
+2025-12-02 16:18:25,864 INFO:  * Detected change in 'C:\\workspace\\myapp\\app.py', reloading
+2025-12-02 16:18:26,206 INFO:  * Restarting with stat
+2025-12-02 16:18:28,421 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-02 16:18:28,437 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-02 16:18:28,484 WARNING:  * Debugger is active!
+2025-12-02 16:18:28,489 INFO:  * Debugger PIN: 727-705-301
+2025-12-02 16:18:58,014 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-02 16:18:58,022 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-02 16:18:58,070 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-02 16:18:58,070 INFO: [33mPress CTRL+C to quit[0m
+2025-12-02 16:18:58,072 INFO:  * Restarting with stat
+2025-12-02 16:18:59,132 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-02 16:18:59,137 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-02 16:18:59,160 WARNING:  * Debugger is active!
+2025-12-02 16:18:59,162 INFO:  * Debugger PIN: 727-705-301
+2025-12-02 16:22:06,177 INFO:  * Detected change in 'C:\\workspace\\myapp\\app.py', reloading
+2025-12-02 16:22:06,322 INFO:  * Restarting with stat
+2025-12-02 16:22:07,455 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-02 16:22:07,462 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-02 16:22:07,489 WARNING:  * Debugger is active!
+2025-12-02 16:22:07,491 INFO:  * Debugger PIN: 727-705-301
+2025-12-02 16:26:57,352 INFO:  * Detected change in 'C:\\workspace\\myapp\\app.py', reloading
+2025-12-02 16:26:57,515 INFO:  * Restarting with stat
+2025-12-02 16:26:58,833 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-02 16:26:58,842 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-02 16:26:58,871 WARNING:  * Debugger is active!
+2025-12-02 16:26:58,873 INFO:  * Debugger PIN: 727-705-301
+2025-12-02 16:27:17,129 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-02 16:27:17,129 INFO: [33mPress CTRL+C to quit[0m
+2025-12-02 16:28:52,379 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:28:52,466 INFO: 127.0.0.1 - - [02/Dec/2025 16:28:52] "GET / HTTP/1.1" 200 -
+2025-12-02 16:28:52,539 INFO: 127.0.0.1 - - [02/Dec/2025 16:28:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-02 16:30:06,015 INFO: 127.0.0.1 - - [02/Dec/2025 16:30:06] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:31:16,925 INFO: 127.0.0.1 - - [02/Dec/2025 16:31:16] "[33mGET /timeline HTTP/1.1[0m" 404 -
+2025-12-02 16:31:39,114 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:31:39,115 INFO: 127.0.0.1 - - [02/Dec/2025 16:31:39] "GET / HTTP/1.1" 200 -
+2025-12-02 16:32:32,050 INFO: 127.0.0.1 - - [02/Dec/2025 16:32:32] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:32:34,980 INFO: adminÇ™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-02 16:32:34,981 INFO: 127.0.0.1 - - [02/Dec/2025 16:32:34] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 16:32:34,988 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:32:34,989 INFO: 127.0.0.1 - - [02/Dec/2025 16:32:34] "GET / HTTP/1.1" 200 -
+2025-12-02 16:33:09,659 INFO: 127.0.0.1 - - [02/Dec/2025 16:33:09] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:33:50,052 INFO: êVãKìäçeÇ™çÏê¨Ç≥ÇÍÇ‹ÇµÇΩ (ÉÜÅ[ÉUÅ[ID: 1)
+2025-12-02 16:33:50,053 INFO: 127.0.0.1 - - [02/Dec/2025 16:33:50] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:33:50,064 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:33:50,067 INFO: 127.0.0.1 - - [02/Dec/2025 16:33:50] "GET / HTTP/1.1" 200 -
+2025-12-02 16:34:09,885 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-12-02 16:34:09,909 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:09] "GET /users HTTP/1.1" 200 -
+2025-12-02 16:34:09,923 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:09] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-12-02 16:34:17,898 INFO: ÉçÉOÉAÉEÉgÇµÇ‹ÇµÇΩ
+2025-12-02 16:34:17,899 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:17] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 16:34:17,909 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:17] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:34:19,581 INFO: adminÇ™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-02 16:34:19,582 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:19] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 16:34:19,590 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:34:19,592 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:19] "GET / HTTP/1.1" 200 -
+2025-12-02 16:34:27,645 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:27] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:34:39,508 INFO: êVãKìäçeÇ™çÏê¨Ç≥ÇÍÇ‹ÇµÇΩ (ÉÜÅ[ÉUÅ[ID: 1)
+2025-12-02 16:34:39,509 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:39] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:34:39,516 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:34:39,518 INFO: 127.0.0.1 - - [02/Dec/2025 16:34:39] "GET / HTTP/1.1" 200 -
+2025-12-02 16:36:40,021 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-12-02 16:36:40,022 INFO: 127.0.0.1 - - [02/Dec/2025 16:36:40] "GET /users HTTP/1.1" 200 -
+2025-12-02 16:36:40,042 INFO: 127.0.0.1 - - [02/Dec/2025 16:36:40] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-12-02 16:36:44,002 INFO: 127.0.0.1 - - [02/Dec/2025 16:36:44] "GET /register HTTP/1.1" 200 -
+2025-12-02 16:37:00,748 WARNING: ì¸óÕïsîıÇ†ÇË
+2025-12-02 16:37:00,749 INFO: 127.0.0.1 - - [02/Dec/2025 16:37:00] "POST /register HTTP/1.1" 200 -
+2025-12-02 16:37:24,560 INFO: 127.0.0.1 - - [02/Dec/2025 16:37:24] "GET /register HTTP/1.1" 200 -
+2025-12-02 16:38:14,198 INFO: êVãKÉÜÅ[ÉUÅ[ìoò^: à¿ç]
+2025-12-02 16:38:14,200 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:14] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-02 16:38:14,208 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-12-02 16:38:14,209 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:14] "GET /users HTTP/1.1" 200 -
+2025-12-02 16:38:14,224 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:14] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-12-02 16:38:14,377 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:14] "GET /static/uploads/01.png HTTP/1.1" 200 -
+2025-12-02 16:38:21,039 INFO: ÉçÉOÉAÉEÉgÇµÇ‹ÇµÇΩ
+2025-12-02 16:38:21,040 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 16:38:21,051 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:21] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:38:27,120 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-02 16:38:27,121 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 16:38:27,129 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:38:27,131 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:27] "GET / HTTP/1.1" 200 -
+2025-12-02 16:38:31,937 INFO: 127.0.0.1 - - [02/Dec/2025 16:38:31] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:39:07,151 INFO: êVãKìäçeÇ™çÏê¨Ç≥ÇÍÇ‹ÇµÇΩ (ÉÜÅ[ÉUÅ[ID: 2)
+2025-12-02 16:39:07,151 INFO: 127.0.0.1 - - [02/Dec/2025 16:39:07] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:39:07,160 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:39:07,163 INFO: 127.0.0.1 - - [02/Dec/2025 16:39:07] "GET / HTTP/1.1" 200 -
+2025-12-02 16:41:54,645 INFO: ÉçÉOÉAÉEÉgÇµÇ‹ÇµÇΩ
+2025-12-02 16:41:54,646 INFO: 127.0.0.1 - - [02/Dec/2025 16:41:54] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 16:41:54,660 INFO: 127.0.0.1 - - [02/Dec/2025 16:41:54] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:42:03,478 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-02 16:42:03,479 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:03] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 16:42:03,486 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 16:42:03,488 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:03] "GET / HTTP/1.1" 200 -
+2025-12-02 16:42:06,093 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:06] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:42:07,867 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:07] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:42:07,877 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:07] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:42:12,033 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:12] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:42:12,044 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:12] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:42:15,897 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:15] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:42:15,908 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:15] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:42:22,667 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:22] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:42:22,677 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:22] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:42:28,385 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:28] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:42:28,396 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:28] "GET /post HTTP/1.1" 200 -
+2025-12-02 16:42:33,217 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:33] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-02 16:42:33,228 INFO: 127.0.0.1 - - [02/Dec/2025 16:42:33] "GET /post HTTP/1.1" 200 -
+2025-12-02 17:00:54,917 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-02 17:00:54,920 INFO: 127.0.0.1 - - [02/Dec/2025 17:00:54] "GET / HTTP/1.1" 200 -
+2025-12-02 17:09:01,649 INFO: 127.0.0.1 - - [02/Dec/2025 17:09:01] "GET /post HTTP/1.1" 200 -
+2025-12-07 19:19:06,921 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 19:19:06,922 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 19:19:35,223 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-07 19:19:35,240 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-07 19:19:35,301 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 19:19:35,301 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 19:19:35,305 INFO:  * Restarting with stat
+2025-12-07 19:19:36,180 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-07 19:19:36,187 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-07 19:19:36,207 WARNING:  * Debugger is active!
+2025-12-07 19:19:36,210 INFO:  * Debugger PIN: 727-705-301
+2025-12-07 19:19:53,089 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 19:19:53,090 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 19:21:09,060 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 19:21:09,060 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 19:24:34,891 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-07 19:24:34,900 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-07 19:24:34,992 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 19:24:34,992 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 19:24:34,993 INFO:  * Restarting with stat
+2025-12-07 19:24:35,999 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-07 19:24:36,007 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-07 19:24:36,029 WARNING:  * Debugger is active!
+2025-12-07 19:24:36,031 INFO:  * Debugger PIN: 727-705-301
+2025-12-07 19:28:06,502 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-07 19:28:07,107 INFO: 127.0.0.1 - - [07/Dec/2025 19:28:07] "GET / HTTP/1.1" 200 -
+2025-12-07 19:28:07,157 INFO: 127.0.0.1 - - [07/Dec/2025 19:28:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-07 19:28:14,472 INFO: 127.0.0.1 - - [07/Dec/2025 19:28:14] "GET /login HTTP/1.1" 200 -
+2025-12-07 19:28:16,442 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-07 19:28:16,445 INFO: 127.0.0.1 - - [07/Dec/2025 19:28:16] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-07 19:28:16,452 INFO: É^ÉCÉÄÉâÉCÉìÇï\é¶
+2025-12-07 19:28:16,454 INFO: 127.0.0.1 - - [07/Dec/2025 19:28:16] "GET / HTTP/1.1" 200 -
+2025-12-07 19:50:11,535 INFO:  * Detected change in 'C:\\workspace\\myapp\\app.py', reloading
+2025-12-07 19:50:11,706 INFO:  * Restarting with stat
+2025-12-07 20:00:46,860 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 20:00:46,861 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 20:01:02,497 INFO: 127.0.0.1 - - [07/Dec/2025 20:01:02] "[33mGET /mypage HTTP/1.1[0m" 404 -
+2025-12-07 20:01:21,215 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 132, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:01:21,361 INFO: 127.0.0.1 - - [07/Dec/2025 20:01:21] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:01:34,166 INFO: 127.0.0.1 - - [07/Dec/2025 20:01:34] "[33mGET /mypage HTTP/1.1[0m" 404 -
+2025-12-07 20:02:49,130 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 132, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:02:49,140 INFO: 127.0.0.1 - - [07/Dec/2025 20:02:49] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:02:55,805 INFO: ÉÜÅ[ÉUÅ[àÍóóÉyÅ[ÉWÇ…ÉAÉNÉZÉX
+2025-12-07 20:02:55,838 INFO: 127.0.0.1 - - [07/Dec/2025 20:02:55] "GET /users HTTP/1.1" 200 -
+2025-12-07 20:02:55,855 INFO: 127.0.0.1 - - [07/Dec/2025 20:02:55] "[33mGET /static/uploads/ HTTP/1.1[0m" 404 -
+2025-12-07 20:02:56,018 INFO: 127.0.0.1 - - [07/Dec/2025 20:02:56] "[36mGET /static/uploads/01.png HTTP/1.1[0m" 304 -
+2025-12-07 20:03:09,487 INFO: 127.0.0.1 - - [07/Dec/2025 20:03:09] "GET /login HTTP/1.1" 200 -
+2025-12-07 20:03:11,465 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-07 20:03:11,466 INFO: 127.0.0.1 - - [07/Dec/2025 20:03:11] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-07 20:03:11,475 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 132, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:03:11,480 INFO: 127.0.0.1 - - [07/Dec/2025 20:03:11] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:03:24,800 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-07 20:03:24,801 INFO: 127.0.0.1 - - [07/Dec/2025 20:03:24] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-07 20:03:24,810 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 132, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:03:24,816 INFO: 127.0.0.1 - - [07/Dec/2025 20:03:24] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:11:33,770 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 20:11:33,771 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 20:11:57,997 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 131, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:11:58,016 INFO: 127.0.0.1 - - [07/Dec/2025 20:11:58] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:12:00,440 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 131, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:12:00,449 INFO: 127.0.0.1 - - [07/Dec/2025 20:12:00] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:12:08,869 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 131, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:12:08,877 INFO: 127.0.0.1 - - [07/Dec/2025 20:12:08] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:12:17,094 INFO: 127.0.0.1 - - [07/Dec/2025 20:12:17] "GET /login HTTP/1.1" 200 -
+2025-12-07 20:12:19,850 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-07 20:12:19,851 INFO: 127.0.0.1 - - [07/Dec/2025 20:12:19] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-07 20:12:19,860 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 131, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 54, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:12:19,866 INFO: 127.0.0.1 - - [07/Dec/2025 20:12:19] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:14:54,384 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 20:14:54,384 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 20:15:05,216 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-07 20:15:05,217 INFO: 127.0.0.1 - - [07/Dec/2025 20:15:05] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-07 20:15:05,267 ERROR: Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\workspace\myapp\app.py", line 131, in timeline
+    return render_template('timeline.html', posts=posts)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\workspace\myapp\templates\timeline.html", line 26, in top-level template code
+    {% set liked = post.likes|selectattr("user_id","equalto",session["user_id"])|list %}
+    ^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 569, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1096, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1131, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 978, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1141, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\workspace\myapp\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) ÉäÉåÅ[ÉVÉáÉì"like"ÇÕë∂ç›ÇµÇ‹ÇπÇÒ
+LINE 2: FROM "like" 
+             ^
+
+[SQL: SELECT "like".id AS like_id, "like".user_id AS like_user_id, "like".post_id AS like_post_id, "like".timestamp AS like_timestamp 
+FROM "like" 
+WHERE %(param_1)s = "like".post_id]
+[parameters: {'param_1': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-07 20:15:05,282 INFO: 127.0.0.1 - - [07/Dec/2025 20:15:05] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-07 20:16:28,590 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-07 20:16:28,606 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-07 20:16:28,726 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-07 20:16:28,726 INFO: [33mPress CTRL+C to quit[0m
+2025-12-07 20:16:28,729 INFO:  * Restarting with stat
+2025-12-07 20:16:29,561 INFO: \u2705 db.create_all() äÆóπÇµÇ‹ÇµÇΩ
+2025-12-07 20:16:29,576 INFO: \u2139\ufe0f AdminÉÜÅ[ÉUÅ[ÇÕä˘Ç…ë∂ç›ÇµÇƒÇ¢Ç‹Ç∑
+2025-12-07 20:16:29,593 WARNING:  * Debugger is active!
+2025-12-07 20:16:29,594 INFO:  * Debugger PIN: 727-705-301
+2025-12-07 20:16:39,328 INFO: 127.0.0.1 - - [07/Dec/2025 20:16:39] "GET / HTTP/1.1" 200 -
+2025-12-07 20:16:57,009 INFO: 127.0.0.1 - - [07/Dec/2025 20:16:57] "[32mGET /like/2 HTTP/1.1[0m" 302 -
+2025-12-07 20:16:57,019 INFO: 127.0.0.1 - - [07/Dec/2025 20:16:57] "GET / HTTP/1.1" 200 -
+2025-12-07 20:16:58,498 INFO: 127.0.0.1 - - [07/Dec/2025 20:16:58] "[32mGET /unlike/2 HTTP/1.1[0m" 302 -
+2025-12-07 20:16:58,509 INFO: 127.0.0.1 - - [07/Dec/2025 20:16:58] "GET / HTTP/1.1" 200 -
+2025-12-07 20:16:59,007 INFO: 127.0.0.1 - - [07/Dec/2025 20:16:59] "[32mGET /like/2 HTTP/1.1[0m" 302 -
+2025-12-07 20:16:59,020 INFO: 127.0.0.1 - - [07/Dec/2025 20:16:59] "GET / HTTP/1.1" 200 -
+2025-12-07 20:17:00,010 INFO: 127.0.0.1 - - [07/Dec/2025 20:17:00] "[32mGET /like/1 HTTP/1.1[0m" 302 -
+2025-12-07 20:17:00,029 INFO: 127.0.0.1 - - [07/Dec/2025 20:17:00] "GET / HTTP/1.1" 200 -
+2025-12-07 20:17:09,269 INFO: 127.0.0.1 - - [07/Dec/2025 20:17:09] "[32mGET /like/3 HTTP/1.1[0m" 302 -
+2025-12-07 20:17:09,285 INFO: 127.0.0.1 - - [07/Dec/2025 20:17:09] "GET / HTTP/1.1" 200 -
+2025-12-07 20:17:36,697 INFO: 127.0.0.1 - - [07/Dec/2025 20:17:36] "GET /post HTTP/1.1" 200 -
+2025-12-07 20:18:09,102 INFO: êVãKìäçeÇ™çÏê¨Ç≥ÇÍÇ‹ÇµÇΩ (ÉÜÅ[ÉUÅ[ID: 2)
+2025-12-07 20:18:09,104 INFO: 127.0.0.1 - - [07/Dec/2025 20:18:09] "[32mPOST /post HTTP/1.1[0m" 302 -
+2025-12-07 20:18:09,118 INFO: 127.0.0.1 - - [07/Dec/2025 20:18:09] "GET / HTTP/1.1" 200 -
+2025-12-07 20:18:15,407 INFO: 127.0.0.1 - - [07/Dec/2025 20:18:15] "[32mGET /like/4 HTTP/1.1[0m" 302 -
+2025-12-07 20:18:15,424 INFO: 127.0.0.1 - - [07/Dec/2025 20:18:15] "GET / HTTP/1.1" 200 -
+2025-12-08 16:06:26,092 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-08 16:06:26,092 INFO: [33mPress CTRL+C to quit[0m
+2025-12-08 16:06:26,422 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:26] "GET / HTTP/1.1" 200 -
+2025-12-08 16:06:26,533 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-08 16:06:38,512 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:38] "GET /login HTTP/1.1" 200 -
+2025-12-08 16:06:40,470 INFO: à¿ç]Ç™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-08 16:06:40,477 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:40] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-08 16:06:40,496 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:40] "GET / HTTP/1.1" 200 -
+2025-12-08 16:06:43,388 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:43] "[32mGET /unlike/4 HTTP/1.1[0m" 302 -
+2025-12-08 16:06:43,429 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:43] "GET / HTTP/1.1" 200 -
+2025-12-08 16:06:45,364 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:45] "[32mGET /like/4 HTTP/1.1[0m" 302 -
+2025-12-08 16:06:45,414 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:45] "GET / HTTP/1.1" 200 -
+2025-12-08 16:06:49,292 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:49] "[32mGET /unlike/2 HTTP/1.1[0m" 302 -
+2025-12-08 16:06:49,348 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:49] "GET / HTTP/1.1" 200 -
+2025-12-08 16:06:51,253 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:51] "[32mGET /like/2 HTTP/1.1[0m" 302 -
+2025-12-08 16:06:51,289 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:51] "GET / HTTP/1.1" 200 -
+2025-12-08 16:06:53,230 INFO: ÉçÉOÉAÉEÉgÇµÇ‹ÇµÇΩ
+2025-12-08 16:06:53,232 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:53] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-08 16:06:53,255 INFO: 127.0.0.1 - - [08/Dec/2025 16:06:53] "GET /login HTTP/1.1" 200 -
+2025-12-08 16:07:03,678 INFO: adminÇ™ÉçÉOÉCÉìÇµÇ‹ÇµÇΩ
+2025-12-08 16:07:03,680 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:03] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-08 16:07:03,706 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:03] "GET / HTTP/1.1" 200 -
+2025-12-08 16:07:10,190 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:10] "[32mGET /like/4 HTTP/1.1[0m" 302 -
+2025-12-08 16:07:10,219 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:10] "GET / HTTP/1.1" 200 -
+2025-12-08 16:07:12,493 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:12] "[32mGET /like/3 HTTP/1.1[0m" 302 -
+2025-12-08 16:07:12,527 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:12] "GET / HTTP/1.1" 200 -
+2025-12-08 16:07:41,518 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:41] "[32mGET /like/2 HTTP/1.1[0m" 302 -
+2025-12-08 16:07:41,541 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:41] "GET / HTTP/1.1" 200 -
+2025-12-08 16:07:43,626 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:43] "[32mGET /like/1 HTTP/1.1[0m" 302 -
+2025-12-08 16:07:43,654 INFO: 127.0.0.1 - - [08/Dec/2025 16:07:43] "GET / HTTP/1.1" 200 -
